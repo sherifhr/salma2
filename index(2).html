@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Salma Reffat | Research &amp; Academic Portfolio</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+<style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: #f8fafc;
+      color: #1e293b;
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+
+    .page {
+      max-width: 1100px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 2rem;
+      box-shadow: 0 20px 35px -8px rgba(0, 0, 0, 0.08), 0 8px 12px -4px rgba(0, 0, 0, 0.03);
+      overflow: hidden;
+      padding: 2.5rem 2.8rem;
+    }
+
+    /* header / profile */
+    .profile-header {
+      display: flex;
+      gap: 2rem;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-bottom: 2.5rem;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 2rem;
+    }
+
+    .profile-photo {
+      flex-shrink: 0;
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid white;
+      outline: 2px solid #2c7a7b;
+      box-shadow: 0 8px 18px rgba(0, 30, 60, 0.15);
+      background: #1e2b4f;
+    }
+
+    .header-text h1 {
+      font-size: 2.6rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #0b1e3a;
+      margin-bottom: 0.3rem;
+      line-height: 1.2;
+    }
+
+    .subhead {
+      font-size: 1.1rem;
+      font-weight: 500;
+      color: #2c7a7b;
+      margin-bottom: 0.8rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem 1.2rem;
+      font-size: 0.95rem;
+      color: #334155;
+    }
+
+    .contact-links a {
+      color: #1e2b4f;
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1.5px solid transparent;
+      transition: border-color 0.2s, color 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .contact-links a:hover {
+      color: #2c7a7b;
+      border-bottom-color: #2c7a7b;
+    }
+
+    .contact-links i {
+      color: #2c7a7b;
+      font-size: 0.9rem;
+      width: 18px;
+    }
+
+    /* section styling */
+    section {
+      margin-bottom: 2.5rem;
+    }
+
+    .section-title {
+      font-size: 1.3rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: #0b1e3a;
+      border-left: 5px solid #2c7a7b;
+      padding-left: 1rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-title i {
+      color: #2c7a7b;
+      font-size: 1.2rem;
+      width: 28px;
+    }
+
+    /* summary */
+    .summary-text {
+      background: #f1f5f9;
+      padding: 1.5rem 1.8rem;
+      border-radius: 18px;
+      font-size: 1rem;
+      color: #1e293b;
+      border: 1px solid #e2e8f0;
+      line-height: 1.7;
+    }
+
+    /* grid layouts for education / experience */
+    .grid-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+
+    .edu-item, .exp-item {
+      margin-bottom: 1.6rem;
+    }
+
+    .edu-item:last-child, .exp-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .item-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .item-title {
+      font-weight: 700;
+      color: #0b1e3a;
+      font-size: 1.1rem;
+    }
+
+    .item-sub {
+      font-weight: 500;
+      color: #2c7a7b;
+      font-size: 0.95rem;
+    }
+
+    .item-date {
+      font-size: 0.85rem;
+      background: #e9eef4;
+      color: #1e2b4f;
+      padding: 0.2rem 0.75rem;
+      border-radius: 30px;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    .item-desc {
+      font-size: 0.95rem;
+      color: #334155;
+      margin-top: 0.35rem;
+      padding-left: 0.2rem;
+    }
+
+    .item-desc ul {
+      list-style-type: none;
+    }
+
+    .item-desc li {
+      margin-bottom: 0.5rem;
+      display: flex;
+      gap: 8px;
+    }
+
+    .item-desc li i {
+      color: #2c7a7b;
+      font-size: 0.75rem;
+      margin-top: 0.45rem;
+      flex-shrink: 0;
+    }
+
+    /* publication cards */
+    .pub-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 18px;
+      padding: 1.3rem 1.6rem;
+      margin-bottom: 1.2rem;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.02);
+      transition: box-shadow 0.25s, border-color 0.2s;
+    }
+
+    .pub-card:hover {
+      box-shadow: 0 8px 20px -6px rgba(0, 40, 70, 0.12);
+      border-color: #b9d4d4;
+    }
+
+    .pub-title {
+      font-weight: 700;
+      color: #0b1e3a;
+      font-size: 1rem;
+      margin-bottom: 0.4rem;
+      line-height: 1.45;
+    }
+
+    .pub-authors {
+      font-size: 0.9rem;
+      color: #475569;
+      margin-bottom: 0.3rem;
+    }
+
+    .pub-journal {
+      font-size: 0.9rem;
+      color: #2c7a7b;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .pub-links {
+      margin-top: 0.6rem;
+      display: flex;
+      gap: 1.2rem;
+      flex-wrap: wrap;
+    }
+
+    .pub-links a {
+      font-size: 0.85rem;
+      text-decoration: none;
+      color: #1e2b4f;
+      background: #f1f5f9;
+      padding: 0.3rem 1rem;
+      border-radius: 30px;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.2s, color 0.2s;
+      border: 1px solid #e2e8f0;
+    }
+
+    .pub-links a:hover {
+      background: #2c7a7b;
+      color: white;
+      border-color: #2c7a7b;
+    }
+
+    .pub-links a i {
+      font-size: 0.8rem;
+    }
+
+    /* skills pills */
+    .skills-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem 0.8rem;
+      margin-top: 0.5rem;
+    }
+
+    .skill-tag {
+      background: #eef6f6;
+      color: #1e4a4a;
+      padding: 0.4rem 1.1rem;
+      border-radius: 40px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      border: 1px solid #cbe0e0;
+      transition: background 0.15s;
+    }
+
+    .skill-tag:hover {
+      background: #d6eaea;
+    }
+
+    /* languages */
+    .lang-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem 3rem;
+      margin-top: 0.5rem;
+    }
+
+    .lang-item {
+      display: flex;
+      align-items: baseline;
+      gap: 0.5rem;
+      font-size: 0.98rem;
+    }
+
+    .lang-name {
+      font-weight: 600;
+      color: #0b1e3a;
+    }
+
+    .lang-level {
+      color: #2c7a7b;
+      font-weight: 500;
+      font-size: 0.9rem;
+    }
+
+    /* references */
+    .ref-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.2rem;
+      margin-top: 0.5rem;
+    }
+
+    .ref-card {
+      background: #f9fcff;
+      padding: 1rem 1.4rem;
+      border-radius: 16px;
+      border: 1px solid #e2e8f0;
+      font-size: 0.92rem;
+    }
+
+    .ref-name {
+      font-weight: 700;
+      color: #0b1e3a;
+    }
+
+    .ref-role {
+      color: #475569;
+      font-size: 0.88rem;
+    }
+
+    .ref-email {
+      margin-top: 0.4rem;
+      color: #2c7a7b;
+      font-weight: 500;
+      font-size: 0.88rem;
+      word-break: break-word;
+    }
+
+    .ref-email i {
+      margin-right: 6px;
+    }
+
+    /* portfolio notice */
+    .portfolio-note {
+      font-size: 0.85rem;
+      color: #64748b;
+      margin-top: 0.4rem;
+    }
+
+    .portfolio-note i {
+      color: #2c7a7b;
+      margin-right: 6px;
+    }
+
+    /* footer */
+    .footer-note {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      text-align: center;
+      font-size: 0.8rem;
+      color: #94a3b8;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    /* responsive */
+    @media (max-width: 750px) {
+      .page {
+        padding: 1.8rem 1.5rem;
+      }
+
+      .profile-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+      }
+
+      .header-text h1 {
+        font-size: 2.1rem;
+      }
+
+      .grid-2col {
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+      }
+
+      .ref-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .profile-photo {
+        width: 110px;
+        height: 110px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .item-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.2rem;
+      }
+
+      .section-title {
+        font-size: 1.15rem;
+      }
+
+      .profile-header {
+        align-items: center;
+        text-align: center;
+      }
+
+      .contact-links {
+        justify-content: center;
+      }
+    }
+  
+:root{--bg:#071321;--surface:#0d1d2d;--panel:#102438;--line:rgba(160,190,210,.16);
+--text:#edf5f8;--muted:#a9bac8;--teal:#4dd6c5;--teal-soft:rgba(77,214,197,.10)}
+html{scroll-behavior:smooth;scroll-padding-top:95px}
+body{background:radial-gradient(ellipse at 12% 0%,rgba(77,214,197,.09),transparent 34%),var(--bg);
+color:var(--text);padding:105px 22px 40px;font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+a{color:var(--teal)}
+.site-nav{position:fixed;z-index:20;top:0;left:0;right:0;background:rgba(7,19,33,.91);
+backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.site-nav-inner{max-width:1100px;margin:auto;min-height:68px;padding:12px 22px;display:flex;
+align-items:center;justify-content:space-between;gap:20px}
+.site-brand{font-size:1.05rem;font-weight:800;letter-spacing:.02em;color:var(--text);text-decoration:none}
+.site-brand span{color:var(--teal)}
+.site-nav-links{display:flex;flex-wrap:wrap;gap:17px}
+.site-nav-links a{font-size:.84rem;color:var(--muted);text-decoration:none}
+.site-nav-links a:hover{color:var(--teal)}
+.page{max-width:1100px;background:rgba(13,29,45,.96);border:1px solid var(--line);border-radius:22px;
+box-shadow:0 28px 90px rgba(0,0,0,.28);padding:clamp(22px,4vw,48px)}
+.profile-header{border-color:var(--line);gap:25px}
+.profile-photo{width:158px;height:158px;border-radius:22px;outline:1px solid rgba(77,214,197,.45);
+border:3px solid #102438}
+.header-text h1{color:var(--text);font-size:clamp(2rem,5vw,3rem)}
+.subhead{color:var(--teal)}
+.contact-links{color:var(--muted)}
+.contact-links a{color:var(--text)}
+.contact-links a:hover{color:var(--teal);border-color:var(--teal)}
+.section-title{color:var(--text);border-left-color:var(--teal)}
+.section-title i,.item-sub,.pub-journal,.item-desc li i,.skill-tag,.lang-level,.ref-email{color:var(--teal)}
+.summary-text,.pub-card,.ref-card{background:var(--panel);border-color:var(--line);color:var(--muted)}
+.item-title,.pub-title,.lang-name,.ref-name{color:var(--text)}
+.item-date{background:var(--teal-soft);color:var(--teal);border:1px solid rgba(77,214,197,.2)}
+.item-desc,.pub-authors,.ref-role{color:var(--muted)}
+.pub-card:hover{border-color:rgba(77,214,197,.5);box-shadow:0 12px 28px rgba(0,0,0,.2)}
+.pub-links a{background:var(--teal-soft);border-color:rgba(77,214,197,.2);color:var(--teal)}
+.pub-links a:hover{background:var(--teal);color:#071321;border-color:var(--teal)}
+.skill-tag{background:var(--teal-soft);border-color:rgba(77,214,197,.2);color:#b9f4ed}
+.skill-tag:hover{background:rgba(77,214,197,.18)}
+.ref-card{background:var(--panel)}
+.portfolio-note{color:var(--muted)}
+.footer-note{border-color:var(--line);color:#8297a8}
+.edu-item,.exp-item{padding:18px 20px;background:var(--panel);border:1px solid var(--line);border-radius:15px}
+.edu-item+.edu-item,.exp-item+.exp-item{margin-top:14px}
+.item-sub a{color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(77,214,197,.35)}
+.item-sub a:hover{border-bottom-color:var(--teal)}
+.section{scroll-margin-top:95px}
+@media(max-width:750px){body{padding:92px 12px 24px}.site-nav-inner{align-items:flex-start;flex-direction:column;gap:8px}
+.site-nav-links{gap:12px}.profile-header{align-items:center;text-align:center}.contact-links{justify-content:center}
+.profile-photo{width:130px;height:130px}.page{padding:24px 18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.skip-link{position:absolute;left:-9999px;top:auto}.skip-link:focus{left:16px;top:75px;z-index:50;background:var(--teal);color:#071321;padding:10px 14px;border-radius:8px}
+/* Refined profile portrait frame */
+.profile-header{align-items:center;gap:30px}
+.profile-photo{
+  display:block;width:190px;height:235px;flex:0 0 190px;
+  object-fit:cover;object-position:center 36%;
+  border-radius:20px;border:4px solid rgba(77,214,197,.28);
+  outline:1px solid rgba(77,214,197,.42);
+  box-shadow:0 14px 34px rgba(0,0,0,.30);
+  background:#102438;
+}
+@media(max-width:750px){
+  .profile-header{align-items:center;text-align:center}
+  .profile-photo{width:156px;height:194px;flex-basis:156px;object-position:center 36%}
+}
+</style>
+<meta content="#071321" name="theme-color"/><meta content="Academic and research profile of Salma Reffat, microbiologist specializing in lactic acid bacteria, probiotics, food engineering and computational molecular modeling." name="description"/></head>
+<body id="top"><a class="skip-link" href="#about">Skip to content</a><div class="site-nav"><div class="site-nav-inner"><a class="site-brand" href="#top">Salma <span>Reffat</span></a><nav aria-label="Page navigation" class="site-nav-links"><a href="#about">About</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#publications">Publications</a><a href="#skills">Skills</a><a href="#references">Contact</a></nav></div></div>
+<div class="page">
+<!-- Header with actual CV photo -->
+<header class="profile-header">
+<!-- The attached CV photo embedded as base64 for portability -->
+<img alt="Salma Reffat" class="profile-photo" decoding="async" height="300" loading="eager" src="salma_profile_photo.jpg" width="240"/>
+<div class="header-text">
+<h1>Salma Reffat</h1>
+<div class="subhead">
+<i class="fas fa-flask"></i> Microbiologist · Probiotic &amp; Molecular Research
+        </div>
+<div class="contact-links">
+<a href="mailto:salmarefaat202@gmail.com"><i class="fas fa-envelope"></i> salmarefaat202@gmail.com</a>
+<a href="#"><i class="fas fa-phone-alt"></i> +20 155 541 94 77</a>
+<a href="#"><i class="fas fa-map-marker-alt"></i> Cairo, Egypt</a>
+<a download="" href="CV_2026-4.pdf"><i class="fas fa-download"></i> Download CV</a></div>
+<div class="portfolio-note">
+<i class="fas fa-external-link-alt"></i> Published website URL – to be updated
+        </div>
+</div>
+</header>
+<!-- Professional summary -->
+<section class="portfolio-section" id="about">
+<h2 class="section-title"><i class="fas fa-bullseye"></i> Professional summary</h2>
+<div class="summary-text">
+        Research-oriented microbiologist with experience in academic research, laboratory work, and higher-education international administration. Specialized in lactic acid bacteria and probiotic characterization, microencapsulation, molecular cloning, microbial fermentation, and computational molecular modeling. Experienced in laboratory protocols, data analysis, scientific writing, international student advising, and cross-cultural coordination. Seeking opportunities in teaching, research, R&amp;D, or university academic administration.
+      </div>
+</section>
+<!-- Education & Experience in two columns -->
+<div class="grid-2col">
+<!-- Education column -->
+<section class="portfolio-section" id="education">
+<h2 class="section-title"><i class="fas fa-graduation-cap"></i> Education</h2>
+<div class="edu-item">
+<div class="item-header">
+<span class="item-title">MSc, Food Engineering</span>
+<span class="item-date">2024–2026</span>
+</div>
+<div class="item-sub"><a href="https://www.itu.edu.tr/en" rel="noopener noreferrer" target="_blank">Istanbul Technical University, Istanbul, Türkiye</a></div>
+<div class="item-desc">
+            High Honors · GPA: 3.84/4.00<br/>
+<strong>Thesis:</strong> In-silico Determination of Potential Antioxidant Activity of Bacteriocins Using Molecular Docking and Molecular Dynamics Simulations<br/>
+<span style="font-size:0.9rem; color:#475569;">Coursework: Genetics of Lactic Acid Bacteria, Microbial Metabolism, Food Microbiology, Food Chemistry &amp; Analysis, Nanotechnology in Food, Engineering Mathematics, Statistics</span>
+</div>
+</div>
+<div class="edu-item">
+<div class="item-header">
+<span class="item-title">BSc, Bioengineering – Genetics and Bioprocess Engineering</span>
+<span class="item-date">2019–2023</span>
+</div>
+<div class="item-sub"><a href="https://www.studyinturkiye.gov.tr/UniversityTurkey/Detail?uId=173499" rel="noopener noreferrer" target="_blank">Abdullah Gül University, Kayseri, Türkiye</a></div>
+<div class="item-desc">
+            GPA: 3.42/4.00<br/>
+<strong>Thesis:</strong> Cloning Masp1 Gene into E. coli and Bioprocess Optimization for the Production of Spider Silk Protein<br/>
+<span style="font-size:0.9rem; color:#475569;">Coursework: Microbiology, Bioengineering Laboratory I–III, Bioprocess Engineering, Metabolic Engineering, Separation Techniques</span>
+</div>
+</div>
+</section>
+<!-- Experience column -->
+<section class="portfolio-section" id="experience">
+<h2 class="section-title"><i class="fas fa-briefcase"></i> Research &amp; professional experience</h2>
+<div class="exp-item">
+<div class="item-header">
+<span class="item-title">Research Intern | Ortakci Laboratory</span>
+<span class="item-date">Jan 2024 – 2026</span>
+</div>
+<div class="item-sub">Istanbul Technical University, Istanbul, Türkiye</div>
+<div class="item-desc">
+<ul>
+<li><i class="fas fa-circle"></i> Isolated and characterized lactic acid bacteria from food matrices for probiotic and functional applications.</li>
+<li><i class="fas fa-circle"></i> Developed microencapsulation systems using ionic gelation and layer-by-layer approaches to support probiotic viability under simulated gastrointestinal conditions.</li>
+<li><i class="fas fa-circle"></i> Conducted molecular docking and molecular dynamics simulations on high-performance computing clusters to investigate bacteriocin-target protein interactions.</li>
+<li><i class="fas fa-circle"></i> Analyzed wet-lab and computational datasets, maintained laboratory protocols, and contributed to scientific publications.</li>
+</ul>
+</div>
+</div>
+<div class="exp-item">
+<div class="item-header">
+<span class="item-title">International Student Exchange Coordinator</span>
+<span class="item-date">Jan 2024 – Apr 2025</span>
+</div>
+<div class="item-sub">Istanbul Technical University, Istanbul, Türkiye</div>
+<div class="item-desc">
+<ul>
+<li><i class="fas fa-circle"></i> Advised partner institutions on application procedures, requirements, deadlines, and documentation.</li>
+<li><i class="fas fa-circle"></i> Delivered orientation sessions for incoming international students at the beginning of semesters.</li>
+<li><i class="fas fa-circle"></i> Coordinated with students and university administrative units to resolve procedural questions.</li>
+<li><i class="fas fa-circle"></i> Guided students through residence-permit requirements and documentation for immigration submissions.</li>
+<li><i class="fas fa-circle"></i> Supported administrative follow-up, document management, and deadline-sensitive processes in a multicultural environment.</li>
+</ul>
+</div>
+</div>
+<div class="exp-item">
+<div class="item-header">
+<span class="item-title">Research Intern | Ortakci Laboratory</span>
+<span class="item-date">Nov 2021 – Jul 2023</span>
+</div>
+<div class="item-sub">Abdullah Gül University, Kayseri, Türkiye</div>
+<div class="item-desc">
+<ul>
+<li><i class="fas fa-circle"></i> Executed molecular cloning workflows including plasmid design, DNA isolation, PCR, heat-shock transformation, and colony screening.</li>
+<li><i class="fas fa-circle"></i> Performed molecular and protein characterization using agarose gel electrophoresis, SDS-PAGE, UV-Vis, and Nanodrop spectrophotometry.</li>
+</ul>
+</div>
+</div>
+<div class="exp-item">
+<div class="item-header">
+<span class="item-title">Summer Intern</span>
+<span class="item-date">Jun 2022 – Sep 2022</span>
+</div>
+<div class="item-sub">Biyolak, Erciyes University Technopark, Kayseri, Türkiye</div>
+<div class="item-desc">
+<ul>
+<li><i class="fas fa-circle"></i> Monitored and optimized batch, static, and dynamic microbial fermentation runs in laboratory bioreactor setups.</li>
+</ul>
+</div>
+</div>
+</section>
+</div>
+<!-- Publications & presentations -->
+<section class="portfolio-section" id="publications">
+<h2 class="section-title"><i class="fas fa-file-alt"></i> Publications &amp; presentations</h2>
+<div class="pub-card">
+<div class="pub-title">Assessing the antibiotic resistance in food lactic acid bacteria: risks in the era of widespread probiotic use</div>
+<div class="pub-authors">Refaat, S. S., Erdem, Z. A., Kasapoğlu, M. Z., Ortakçı, F., &amp; Dertli. (2025)</div>
+<div class="pub-journal"><i class="fas fa-book-open"></i> Food Science &amp; Nutrition, 13(8), e70740</div>
+<div class="pub-links">
+<a href="https://doi.org/10.1002/fsn3.70740" rel="noopener" target="_blank"><i class="fas fa-external-link-alt"></i> DOI: 10.1002/fsn3.70740</a>
+<a href="https://pubmed.ncbi.nlm.nih.gov/40755505/" rel="noopener noreferrer" target="_blank"><i class="fas fa-file-pdf"></i> View publication</a>
+</div>
+</div>
+<div class="pub-card">
+<div class="pub-title">In-silico evaluation of antioxidant activity of lactic acid bacteria- and Bifidobacterium-derived bacteriocins against Keap1</div>
+<div class="pub-authors">Reffat, S. S. H., Erol, İ., &amp; Ortakçı, F. (2026)</div>
+<div class="pub-journal"><i class="fas fa-chalkboard-teacher"></i> 5th International Graduate Research Symposium (IGRS'26), May 11–13, 2026, Istanbul Technical University Graduate School, Istanbul, Türkiye</div>
+<div class="pub-links">
+<a href="https://polen.itu.edu.tr/entities/publication/41011d36-4844-4fb8-9599-e7cf476033a1" rel="noopener noreferrer" target="_blank"><i class="fas fa-file-powerpoint"></i> Symposium abstract</a>
+<a href="https://lee.itu.edu.tr/docs/librariesprovider66/igrs/detailed-programme.pdf" rel="noopener noreferrer" target="_blank"><i class="fas fa-calendar-alt"></i> Symposium programme</a>
+</div>
+</div>
+</section>
+<!-- Technical skills -->
+<section class="portfolio-section" id="skills">
+<h2 class="section-title"><i class="fas fa-cogs"></i> Technical &amp; professional skills</h2>
+<div class="skills-container">
+<span class="skill-tag">LAB isolation &amp; characterization</span>
+<span class="skill-tag">Probiotic research</span>
+<span class="skill-tag">Microencapsulation (ionic gelation, LbL)</span>
+<span class="skill-tag">Molecular docking</span>
+<span class="skill-tag">Molecular dynamics</span>
+<span class="skill-tag">HPC</span>
+<span class="skill-tag">Molecular cloning</span>
+<span class="skill-tag">Plasmid design</span>
+<span class="skill-tag">DNA isolation</span>
+<span class="skill-tag">PCR</span>
+<span class="skill-tag">Heat-shock transformation</span>
+<span class="skill-tag">Colony screening</span>
+<span class="skill-tag">Agarose gel electrophoresis</span>
+<span class="skill-tag">SDS-PAGE</span>
+<span class="skill-tag">UV-Vis</span>
+<span class="skill-tag">Nanodrop</span>
+<span class="skill-tag">Microbial fermentation</span>
+<span class="skill-tag">Research data analysis</span>
+<span class="skill-tag">Scientific writing</span>
+<span class="skill-tag">Laboratory protocols</span>
+<span class="skill-tag">Student advising</span>
+<span class="skill-tag">Academic coordination</span>
+</div>
+</section>
+<!-- Languages -->
+<section class="portfolio-section" id="languages">
+<h2 class="section-title"><i class="fas fa-language"></i> Languages</h2>
+<div class="lang-grid">
+<div class="lang-item"><span class="lang-name">Arabic</span> <span class="lang-level">Native</span></div>
+<div class="lang-item"><span class="lang-name">English</span> <span class="lang-level">Professional proficiency (C2); TOEFL 118/120 (May 9, 2026)</span></div>
+<div class="lang-item"><span class="lang-name">Turkish</span> <span class="lang-level">Basic proficiency (A1)</span></div>
+</div>
+</section>
+<!-- References -->
+<section class="portfolio-section" id="references">
+<h2 class="section-title"><i class="fas fa-address-card"></i> References</h2>
+<div class="ref-grid">
+<div class="ref-card">
+<div class="ref-name">Dr. Fatih Ortakci</div>
+<div class="ref-role">Thesis Research Advisor, Department of Food Engineering, Istanbul Technical University</div>
+<div class="ref-email"><i class="fas fa-envelope"></i> f.ortakci@gmail.com</div>
+</div>
+<div class="ref-card">
+<div class="ref-name">Dr. Ismail Erol</div>
+<div class="ref-role">Academic Collaborator, Department of Analytical Chemistry, School of Medicine, Bahçeşehir University</div>
+<div class="ref-email"><i class="fas fa-envelope"></i> ismailerol21@gmail.com</div>
+</div>
+</div>
+</section>
+<!-- Footer with quick note -->
+<div class="footer-note">
+<i class="fas fa-flask"></i> Salma Reffat · Microbiology &amp; Molecular Research · Cairo, Egypt
+    </div>
+</div>
+</body>
+</html>
